@@ -1,0 +1,545 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SMAIT Technology | Software Development Company</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #080d19;
+    color: #fff;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* NAVBAR */
+header {
+    padding: 22px 0;
+    border-bottom: 1px solid #202a3c;
+    position: sticky;
+    top: 0;
+    background: rgba(8,13,25,.95);
+    z-index: 100;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #fff;
+}
+
+.logo span {
+    color: #795cff;
+}
+
+nav ul {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+nav a {
+    text-decoration: none;
+    color: #c5ccda;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: #987fff;
+}
+
+.btn {
+    background: linear-gradient(90deg,#6547ff,#9a5cff);
+    padding: 13px 25px;
+    border-radius: 8px;
+    color: white;
+    text-decoration: none;
+    display: inline-block;
+    font-weight: bold;
+}
+
+/* HERO */
+.hero {
+    padding: 120px 0;
+    text-align: center;
+    background:
+    radial-gradient(ellipse at 50% 20%,#29205e 0%,transparent 55%);
+}
+
+.tag {
+    color: #a994ff;
+    border: 1px solid #55439b;
+    padding: 8px 18px;
+    border-radius: 30px;
+    display: inline-block;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-size: clamp(42px,6vw,72px);
+    line-height: 1.12;
+    max-width: 950px;
+    margin: auto;
+}
+
+.hero h1 span {
+    color: #9877ff;
+}
+
+.hero p {
+    color: #aab4c6;
+    max-width: 650px;
+    margin: 25px auto 35px;
+    font-size: 18px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.btn-outline {
+    border: 1px solid #606d83;
+    padding: 13px 25px;
+    border-radius: 8px;
+    color: white;
+    text-decoration: none;
+}
+
+/* SECTION */
+section {
+    padding: 85px 0;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-title h2 {
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+.section-title p {
+    color: #aab4c6;
+}
+
+/* SERVICES */
+.services {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 22px;
+}
+
+.card {
+    padding: 30px;
+    border: 1px solid #253149;
+    background: #101a2b;
+    border-radius: 15px;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    border-color: #8969ff;
+}
+
+.card .icon {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.card h3 {
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #aab4c6;
+    font-size: 15px;
+}
+
+/* ABOUT */
+.about {
+    background: #0e1626;
+}
+
+.about-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 50px;
+}
+
+.about-content h2 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.about-content p {
+    color: #aab4c6;
+    margin-bottom: 20px;
+}
+
+.about-box {
+    background: linear-gradient(135deg,#242052,#171c35);
+    border: 1px solid #39346d;
+    padding: 45px;
+    border-radius: 20px;
+    text-align: center;
+}
+
+.about-box h3 {
+    font-size: 55px;
+    color: #a48aff;
+}
+
+/* TECHNOLOGIES */
+.tech-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+.tech {
+    background: #121e32;
+    border: 1px solid #293650;
+    padding: 17px 28px;
+    border-radius: 10px;
+    color: #dce2f0;
+}
+
+/* PROJECTS */
+.projects {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 22px;
+}
+
+.project {
+    background: #121e32;
+    border-radius: 15px;
+    overflow: hidden;
+    border: 1px solid #293650;
+}
+
+.project-image {
+    height: 190px;
+    display: grid;
+    place-items: center;
+    font-size: 55px;
+    background: linear-gradient(135deg,#30215d,#172f51);
+}
+
+.project-info {
+    padding: 25px;
+}
+
+.project-info p {
+    color: #aab4c6;
+    margin-top: 10px;
+}
+
+/* CONTACT */
+.contact {
+    background: #0e1626;
+    text-align: center;
+}
+
+.contact p {
+    color: #aab4c6;
+    margin: 15px auto 30px;
+}
+
+/* FOOTER */
+footer {
+    padding: 35px 0;
+    border-top: 1px solid #293650;
+    text-align: center;
+    color: #8490a4;
+}
+
+/* RESPONSIVE */
+@media(max-width:850px) {
+    .services,.projects {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .about-content {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media(max-width:600px) {
+    nav ul {
+        display: none;
+    }
+
+    .hero {
+        padding: 85px 0;
+    }
+
+    .services,.projects {
+        grid-template-columns: 1fr;
+    }
+
+    .section-title h2,
+    .about-content h2 {
+        font-size: 30px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="container">
+<nav>
+    <div class="logo">SMAIT<span>.</span></div>
+
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <a href="#contact" class="btn">Let's Talk</a>
+</nav>
+</div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+<div class="container">
+
+<div class="tag">✦ Your Technology Partner</div>
+
+<h1>
+Building Digital
+<br>
+<span>Experiences</span>
+That Matter.
+</h1>
+
+<p>
+We transform innovative ideas into powerful digital products.
+From software development to mobile applications,
+we build technology that moves businesses forward.
+</p>
+
+<div class="hero-buttons">
+    <a href="#projects" class="btn">Explore Our Work →</a>
+    <a href="#contact" class="btn-outline">Contact Us</a>
+</div>
+
+</div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+<div class="container about-content">
+
+<div>
+    <div class="tag">ABOUT OUR COMPANY</div>
+    <h2>Innovation Meets Technology.</h2>
+
+    <p>
+    SMAIT Technology is a software development company
+    focused on creating modern, scalable and innovative
+    digital solutions.
+    </p>
+
+    <p>
+    Our mission is to help businesses grow through
+    technology, creativity and engineering excellence.
+    </p>
+
+    <a href="#contact" class="btn">Work With Us</a>
+</div>
+
+<div class="about-box">
+    <h3>∞</h3>
+    <h2>Think. Build. Innovate.</h2>
+    <p>Turning ambitious ideas into real-world technology.</p>
+</div>
+
+</div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+<div class="container">
+
+<div class="section-title">
+    <h2>Our Services</h2>
+    <p>Complete digital solutions for modern businesses.</p>
+</div>
+
+<div class="services">
+
+<div class="card">
+    <div class="icon">🌐</div>
+    <h3>Web Development</h3>
+    <p>Modern, responsive and high-performance websites and web applications.</p>
+</div>
+
+<div class="card">
+    <div class="icon">📱</div>
+    <h3>Mobile App Development</h3>
+    <p>Powerful Android and iOS applications built for outstanding experiences.</p>
+</div>
+
+<div class="card">
+    <div class="icon">🎮</div>
+    <h3>Game Development</h3>
+    <p>Creative 2D and 3D games with engaging gameplay and modern technology.</p>
+</div>
+
+<div class="card">
+    <div class="icon">🤖</div>
+    <h3>AI Solutions</h3>
+    <p>Intelligent automation and AI-powered digital solutions.</p>
+</div>
+
+<div class="card">
+    <div class="icon">🎨</div>
+    <h3>UI/UX Design</h3>
+    <p>Beautiful, user-friendly interfaces designed around customer needs.</p>
+</div>
+
+<div class="card">
+    <div class="icon">⚙️</div>
+    <h3>Custom Software</h3>
+    <p>Scalable business software tailored to your requirements.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- TECHNOLOGIES -->
+<section>
+<div class="container">
+
+<div class="section-title">
+    <h2>Technologies We Use</h2>
+    <p>Modern tools. Powerful solutions.</p>
+</div>
+
+<div class="tech-list">
+    <div class="tech">Flutter</div>
+    <div class="tech">Dart</div>
+    <div class="tech">HTML5</div>
+    <div class="tech">CSS3</div>
+    <div class="tech">JavaScript</div>
+    <div class="tech">React</div>
+    <div class="tech">Next.js</div>
+    <div class="tech">Node.js</div>
+    <div class="tech">Firebase</div>
+    <div class="tech">Python</div>
+    <div class="tech">MySQL</div>
+    <div class="tech">Git</div>
+</div>
+
+</div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+<div class="container">
+
+<div class="section-title">
+    <h2>Our Featured Projects</h2>
+    <p>Explore what we can create with technology.</p>
+</div>
+
+<div class="projects">
+
+<div class="project">
+    <div class="project-image">📱</div>
+    <div class="project-info">
+        <h3>Mobile Applications</h3>
+        <p>Smart and scalable Android and iOS applications.</p>
+    </div>
+</div>
+
+<div class="project">
+    <div class="project-image">🎮</div>
+    <div class="project-info">
+        <h3>Gaming Solutions</h3>
+        <p>Interactive and entertaining gaming experiences.</p>
+    </div>
+</div>
+
+<div class="project">
+    <div class="project-image">💻</div>
+    <div class="project-info">
+        <h3>Business Websites</h3>
+        <p>Professional websites and digital platforms.</p>
+    </div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+<div class="container">
+
+<div class="tag">LET'S BUILD SOMETHING GREAT</div>
+
+<h2 style="font-size:40px;">
+Have an Idea? Let's Make It Real.
+</h2>
+
+<p>
+Have a project in mind? Let's discuss how technology
+can help your business grow.
+</p>
+
+<a href="mailto:hello@smaittechnology.com" class="btn">
+Start a Project →
+</a>
+
+</div>
+</section>
+
+<footer>
+<div class="container">
+    <div class="logo">SMAIT<span>.</span></div>
+    <p>© 2026 SMAIT Technology. All Rights Reserved.</p>
+    <p>Designed for Innovation. Built for the Future.</p>
+</div>
+</footer>
+
+</body>
+</html>
